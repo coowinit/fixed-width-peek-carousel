@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>固定宽度预览轮播 | Swiper</title>
+  <link rel="stylesheet" href="vendor/swiper/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <section class="peek-carousel" id="peek-carousel" aria-labelledby="peek-carousel-title">
+      <div class="peek-carousel-inner">
+        <header class="section-heading">
+          <h1 id="peek-carousel-title">固定宽度预览轮播</h1>
+          <p>不预设“一屏显示几张”，而是先定义卡片最舒服的自然尺寸，再让视口决定可见数量。</p>
+        </header>
+
+        <div class="carousel-toolbar">
+          <div class="tab-scroll">
+            <ul class="tab-list" role="tablist" aria-label="轮播分类">
+              <li class="tab-item" role="presentation">
+                <button class="tab-btn is-active" id="tab-all" type="button" role="tab" aria-selected="true" aria-controls="panel-all" tabindex="0" data-tab="all">全部</button>
+              </li>
+              <li class="tab-item" role="presentation">
+                <button class="tab-btn" id="tab-layout" type="button" role="tab" aria-selected="false" aria-controls="panel-layout" tabindex="-1" data-tab="layout">布局</button>
+              </li>
+              <li class="tab-item" role="presentation">
+                <button class="tab-btn" id="tab-interaction" type="button" role="tab" aria-selected="false" aria-controls="panel-interaction" tabindex="-1" data-tab="interaction">交互</button>
+              </li>
+              <li class="tab-item" role="presentation">
+                <button class="tab-btn" id="tab-responsive" type="button" role="tab" aria-selected="false" aria-controls="panel-responsive" tabindex="-1" data-tab="responsive">响应式</button>
+              </li>
+              <li class="tab-item" role="presentation">
+                <button class="tab-btn" id="tab-detail" type="button" role="tab" aria-selected="false" aria-controls="panel-detail" tabindex="-1" data-tab="detail">细节</button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="carousel-nav" aria-label="轮播方向控制">
+            <button class="nav-btn nav-prev" type="button" aria-label="上一张" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/><path d="M8 12h11"/></svg>
+            </button>
+            <button class="nav-btn nav-next" type="button" aria-label="下一张">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/><path d="M5 12h11"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-panel is-active" id="panel-all" role="tabpanel" aria-labelledby="tab-all">
+          <div class="carousel-viewport">
+            <div class="swiper model-swiper" data-swiper-panel="all">
+              <div class="swiper-wrapper">
+              <div class="swiper-slide" style="--slide-delay: 0ms;">
+                <a class="model-card" href="#" aria-label="固定宽度卡片">
+                  <span class="model-thumbnail">
+                    <img src="images/01.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">固定宽度卡片</strong>
+                    <span class="model-subtitle">桌面端保持 370px 自然宽度，不按容器平均分配。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 70ms;">
+                <a class="model-card" href="#" aria-label="下一张预览">
+                  <span class="model-thumbnail">
+                    <img src="images/02.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">下一张预览</strong>
+                    <span class="model-subtitle">通过外层裁切与内部可见溢出，持续暗示后方还有内容。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 140ms;">
+                <a class="model-card" href="#" aria-label="自然可视数量">
+                  <span class="model-thumbnail">
+                    <img src="images/03.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">自然可视数量</strong>
+                    <span class="model-subtitle">Swiper 使用 slidesPerView: &#x27;auto&#x27;，让视口决定能看到几张。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 210ms;">
+                <a class="model-card" href="#" aria-label="桌面方向控制">
+                  <span class="model-thumbnail">
+                    <img src="images/04.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">桌面方向控制</strong>
+                    <span class="model-subtitle">大屏提供上一张与下一张按钮，边界状态自动禁用。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 280ms;">
+                <a class="model-card" href="#" aria-label="移动端触控">
+                  <span class="model-thumbnail">
+                    <img src="images/05.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">移动端触控</strong>
+                    <span class="model-subtitle">手机端卡片改为 300px，并隐藏方向按钮，优先手势滑动。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 350ms;">
+                <a class="model-card" href="#" aria-label="分类 Tabs">
+                  <span class="model-thumbnail">
+                    <img src="images/06.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">分类 Tabs</strong>
+                    <span class="model-subtitle">同一套视觉结构支持多个分类面板，切换逻辑保持清晰。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 350ms;">
+                <a class="model-card" href="#" aria-label="延迟初始化">
+                  <span class="model-thumbnail">
+                    <img src="images/07.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">延迟初始化</strong>
+                    <span class="model-subtitle">分类首次打开时才创建 Swiper，避免隐藏容器尺寸计算异常。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 350ms;">
+                <a class="model-card" href="#" aria-label="图片比例锁定">
+                  <span class="model-thumbnail">
+                    <img src="images/08.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">图片比例锁定</strong>
+                    <span class="model-subtitle">aspect-ratio: 370 / 497，桌面与手机保持统一竖版构图。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 350ms;">
+                <a class="model-card" href="#" aria-label="底部渐变文字层">
+                  <span class="model-thumbnail">
+                    <img src="images/09.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">底部渐变文字层</strong>
+                    <span class="model-subtitle">文字独立于图片，通过伪元素渐变保证可读性与视觉完整。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 350ms;">
+                <a class="model-card" href="#" aria-label="克制的 Hover">
+                  <span class="model-thumbnail">
+                    <img src="images/10.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">克制的 Hover</strong>
+                    <span class="model-subtitle">仅放大到 1.02，动效缓慢且轻，不破坏大图展示的稳定感。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 350ms;">
+                <a class="model-card" href="#" aria-label="Swiper 本地加载">
+                  <span class="model-thumbnail">
+                    <img src="images/11.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">Swiper 本地加载</strong>
+                    <span class="model-subtitle">JS 与 CSS 均放在项目目录，演示运行时不依赖远程 CDN。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 350ms;">
+                <a class="model-card" href="#" aria-label="响应式留白">
+                  <span class="model-thumbnail">
+                    <img src="images/12.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">响应式留白</strong>
+                    <span class="model-subtitle">桌面使用宽留白，手机收敛到 20px，保留下一张露出空间。</span>
+                  </span>
+                </a>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-panel" id="panel-layout" role="tabpanel" aria-labelledby="tab-layout" hidden>
+          <div class="carousel-viewport">
+            <div class="swiper model-swiper" data-swiper-panel="layout">
+              <div class="swiper-wrapper">
+              <div class="swiper-slide" style="--slide-delay: 0ms;">
+                <a class="model-card" href="#" aria-label="固定宽度卡片">
+                  <span class="model-thumbnail">
+                    <img src="images/01.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">固定宽度卡片</strong>
+                    <span class="model-subtitle">桌面端保持 370px 自然宽度，不按容器平均分配。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 70ms;">
+                <a class="model-card" href="#" aria-label="下一张预览">
+                  <span class="model-thumbnail">
+                    <img src="images/02.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">下一张预览</strong>
+                    <span class="model-subtitle">通过外层裁切与内部可见溢出，持续暗示后方还有内容。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 140ms;">
+                <a class="model-card" href="#" aria-label="自然可视数量">
+                  <span class="model-thumbnail">
+                    <img src="images/03.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">自然可视数量</strong>
+                    <span class="model-subtitle">Swiper 使用 slidesPerView: &#x27;auto&#x27;，让视口决定能看到几张。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 210ms;">
+                <a class="model-card" href="#" aria-label="图片比例锁定">
+                  <span class="model-thumbnail">
+                    <img src="images/08.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">图片比例锁定</strong>
+                    <span class="model-subtitle">aspect-ratio: 370 / 497，桌面与手机保持统一竖版构图。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 280ms;">
+                <a class="model-card" href="#" aria-label="底部渐变文字层">
+                  <span class="model-thumbnail">
+                    <img src="images/09.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">底部渐变文字层</strong>
+                    <span class="model-subtitle">文字独立于图片，通过伪元素渐变保证可读性与视觉完整。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 350ms;">
+                <a class="model-card" href="#" aria-label="响应式留白">
+                  <span class="model-thumbnail">
+                    <img src="images/12.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">响应式留白</strong>
+                    <span class="model-subtitle">桌面使用宽留白，手机收敛到 20px，保留下一张露出空间。</span>
+                  </span>
+                </a>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-panel" id="panel-interaction" role="tabpanel" aria-labelledby="tab-interaction" hidden>
+          <div class="carousel-viewport">
+            <div class="swiper model-swiper" data-swiper-panel="interaction">
+              <div class="swiper-wrapper">
+              <div class="swiper-slide" style="--slide-delay: 0ms;">
+                <a class="model-card" href="#" aria-label="桌面方向控制">
+                  <span class="model-thumbnail">
+                    <img src="images/04.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">桌面方向控制</strong>
+                    <span class="model-subtitle">大屏提供上一张与下一张按钮，边界状态自动禁用。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 70ms;">
+                <a class="model-card" href="#" aria-label="分类 Tabs">
+                  <span class="model-thumbnail">
+                    <img src="images/06.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">分类 Tabs</strong>
+                    <span class="model-subtitle">同一套视觉结构支持多个分类面板，切换逻辑保持清晰。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 140ms;">
+                <a class="model-card" href="#" aria-label="延迟初始化">
+                  <span class="model-thumbnail">
+                    <img src="images/07.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">延迟初始化</strong>
+                    <span class="model-subtitle">分类首次打开时才创建 Swiper，避免隐藏容器尺寸计算异常。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 210ms;">
+                <a class="model-card" href="#" aria-label="克制的 Hover">
+                  <span class="model-thumbnail">
+                    <img src="images/10.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">克制的 Hover</strong>
+                    <span class="model-subtitle">仅放大到 1.02，动效缓慢且轻，不破坏大图展示的稳定感。</span>
+                  </span>
+                </a>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-panel" id="panel-responsive" role="tabpanel" aria-labelledby="tab-responsive" hidden>
+          <div class="carousel-viewport">
+            <div class="swiper model-swiper" data-swiper-panel="responsive">
+              <div class="swiper-wrapper">
+              <div class="swiper-slide" style="--slide-delay: 0ms;">
+                <a class="model-card" href="#" aria-label="下一张预览">
+                  <span class="model-thumbnail">
+                    <img src="images/02.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">下一张预览</strong>
+                    <span class="model-subtitle">通过外层裁切与内部可见溢出，持续暗示后方还有内容。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 70ms;">
+                <a class="model-card" href="#" aria-label="移动端触控">
+                  <span class="model-thumbnail">
+                    <img src="images/05.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">移动端触控</strong>
+                    <span class="model-subtitle">手机端卡片改为 300px，并隐藏方向按钮，优先手势滑动。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 140ms;">
+                <a class="model-card" href="#" aria-label="延迟初始化">
+                  <span class="model-thumbnail">
+                    <img src="images/07.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">延迟初始化</strong>
+                    <span class="model-subtitle">分类首次打开时才创建 Swiper，避免隐藏容器尺寸计算异常。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 210ms;">
+                <a class="model-card" href="#" aria-label="图片比例锁定">
+                  <span class="model-thumbnail">
+                    <img src="images/08.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">图片比例锁定</strong>
+                    <span class="model-subtitle">aspect-ratio: 370 / 497，桌面与手机保持统一竖版构图。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 280ms;">
+                <a class="model-card" href="#" aria-label="响应式留白">
+                  <span class="model-thumbnail">
+                    <img src="images/12.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">响应式留白</strong>
+                    <span class="model-subtitle">桌面使用宽留白，手机收敛到 20px，保留下一张露出空间。</span>
+                  </span>
+                </a>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-panel" id="panel-detail" role="tabpanel" aria-labelledby="tab-detail" hidden>
+          <div class="carousel-viewport">
+            <div class="swiper model-swiper" data-swiper-panel="detail">
+              <div class="swiper-wrapper">
+              <div class="swiper-slide" style="--slide-delay: 0ms;">
+                <a class="model-card" href="#" aria-label="图片比例锁定">
+                  <span class="model-thumbnail">
+                    <img src="images/08.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">图片比例锁定</strong>
+                    <span class="model-subtitle">aspect-ratio: 370 / 497，桌面与手机保持统一竖版构图。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 70ms;">
+                <a class="model-card" href="#" aria-label="底部渐变文字层">
+                  <span class="model-thumbnail">
+                    <img src="images/09.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">底部渐变文字层</strong>
+                    <span class="model-subtitle">文字独立于图片，通过伪元素渐变保证可读性与视觉完整。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 140ms;">
+                <a class="model-card" href="#" aria-label="克制的 Hover">
+                  <span class="model-thumbnail">
+                    <img src="images/10.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">克制的 Hover</strong>
+                    <span class="model-subtitle">仅放大到 1.02，动效缓慢且轻，不破坏大图展示的稳定感。</span>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="--slide-delay: 210ms;">
+                <a class="model-card" href="#" aria-label="Swiper 本地加载">
+                  <span class="model-thumbnail">
+                    <img src="images/11.svg" alt="" loading="lazy">
+                  </span>
+                  <span class="model-box">
+                    <strong class="model-title">Swiper 本地加载</strong>
+                    <span class="model-subtitle">JS 与 CSS 均放在项目目录，演示运行时不依赖远程 CDN。</span>
+                  </span>
+                </a>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

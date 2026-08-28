@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1014" role="img" aria-label="抽象建筑占位图 09">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0ebe4"/>
+      <stop offset="1" stop-color="#d8d1c7"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#867662" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#3f4544" stop-opacity=".98"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="1014" fill="url(#sky)"/>
+  <circle cx="525" cy="160" r="70" fill="#f0ebe4" opacity=".82"/>
+  <path d="M0 425 C170 355 290 460 465 405 C595 367 670 435 760 390 V1014 H0Z" fill="#d8d1c7" opacity=".72"/>
+  <rect x="223" y="430" width="225" height="418" rx="6" fill="url(#glass)"/>
+  <rect x="461" y="475" width="210" height="315" rx="6" fill="#3f4544" opacity=".88"/>
+  <path d="M253 505 H353 V760 H253Z" fill="#f0ebe4" opacity=".23"/>
+  <path d="M485 590 H606 V765 H485Z" fill="#f0ebe4" opacity=".18"/>
+  <path d="M0 850 C150 815 255 900 390 862 C540 820 635 872 760 836 V1014 H0Z" fill="#3f4544" opacity=".14"/>
+  <path d="M60 900 H700" stroke="#3f4544" stroke-opacity=".15" stroke-width="2"/>
+</svg>
